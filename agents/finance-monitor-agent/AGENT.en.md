@@ -1,3 +1,9 @@
+---
+name: finance-monitor-agent
+description: Use when the user wants to run Finance Monitor Agent autonomously with a perceive-plan-act-verify-report loop. Watches watchlists, filings, and finance news; reports only on change
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Finance Monitor Agent
 
 > Watches watchlists, filings, and finance news; reports only on change

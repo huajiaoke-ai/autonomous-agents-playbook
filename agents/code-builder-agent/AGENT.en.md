@@ -1,3 +1,9 @@
+---
+name: code-builder-agent
+description: Use when the user wants to run Code Builder Agent autonomously with a perceive-plan-act-verify-report loop. From spec to working code: write, test, fix, repeat until green
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Code Builder Agent
 
 > From spec to working code: write, test, fix, repeat until green

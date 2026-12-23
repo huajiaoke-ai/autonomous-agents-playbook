@@ -1,3 +1,9 @@
+---
+name: content-creator-agent
+description: Use when the user wants to run Content Creator Agent autonomously with a perceive-plan-act-verify-report loop. From topic to publishable draft: outline, draft, visuals, checklist
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Content Creator Agent
 
 > From topic to publishable draft: outline, draft, visuals, checklist

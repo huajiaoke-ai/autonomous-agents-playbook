@@ -1,3 +1,9 @@
+---
+name: personal-assistant-agent
+description: 当用户需要全自动运行个人助理 Agent · Personal Assistant Agent时使用，自主循环感知、规划、执行、验证并汇报。日程、提醒、订票比价、生活杂务的统一入口
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 个人助理 Agent · Personal Assistant Agent
 
 > 日程、提醒、订票比价、生活杂务的统一入口

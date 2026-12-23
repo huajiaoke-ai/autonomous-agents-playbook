@@ -1,3 +1,9 @@
+---
+name: code-builder-agent
+description: 当用户需要全自动运行编程构建 Agent · Code Builder Agent时使用，自主循环感知、规划、执行、验证并汇报。从需求到可运行代码：写、测、修，循环到通过为止
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 编程构建 Agent · Code Builder Agent
 
 > 从需求到可运行代码：写、测、修，循环到通过为止

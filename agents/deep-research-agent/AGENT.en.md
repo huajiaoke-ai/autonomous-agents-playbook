@@ -1,3 +1,9 @@
+---
+name: deep-research-agent
+description: Use when the user wants to run Deep Research Agent autonomously with a perceive-plan-act-verify-report loop. Turns one question into a sourced, cross-checked report
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Deep Research Agent
 
 > Turns one question into a sourced, cross-checked report

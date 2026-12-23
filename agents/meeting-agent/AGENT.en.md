@@ -1,3 +1,9 @@
+---
+name: meeting-agent
+description: Use when the user wants to run Meeting Agent autonomously with a perceive-plan-act-verify-report loop. Preps briefs, writes minutes, and tracks action items to done
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Meeting Agent
 
 > Preps briefs, writes minutes, and tracks action items to done

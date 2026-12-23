@@ -1,3 +1,9 @@
+---
+name: data-analyst-agent
+description: Use when the user wants to run Data Analyst Agent autonomously with a perceive-plan-act-verify-report loop. Cleans, analyzes, and charts tabular data with conclusions
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Data Analyst Agent
 
 > Cleans, analyzes, and charts tabular data with conclusions

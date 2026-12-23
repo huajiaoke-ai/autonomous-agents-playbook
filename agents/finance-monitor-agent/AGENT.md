@@ -1,3 +1,9 @@
+---
+name: finance-monitor-agent
+description: 当用户需要全自动运行财经监控 Agent · Finance Monitor Agent时使用，自主循环感知、规划、执行、验证并汇报。盯住自选股、公告和财经新闻，有变化才汇报
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 财经监控 Agent · Finance Monitor Agent
 
 > 盯住自选股、公告和财经新闻，有变化才汇报

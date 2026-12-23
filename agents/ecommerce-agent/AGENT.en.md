@@ -1,3 +1,9 @@
+---
+name: ecommerce-agent
+description: Use when the user wants to run E-commerce Agent autonomously with a perceive-plan-act-verify-report loop. Tracks store metrics, competitor prices, and reviews into action lists
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # E-commerce Agent
 
 > Tracks store metrics, competitor prices, and reviews into action lists

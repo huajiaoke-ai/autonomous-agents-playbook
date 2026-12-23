@@ -1,3 +1,9 @@
+---
+name: web-monitor-agent
+description: Use when the user wants to run Web Monitor Agent autonomously with a perceive-plan-act-verify-report loop. Watches pages for price, stock, or announcement changes
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Web Monitor Agent
 
 > Watches pages for price, stock, or announcement changes

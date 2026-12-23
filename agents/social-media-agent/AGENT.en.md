@@ -1,3 +1,9 @@
+---
+name: social-media-agent
+description: Use when the user wants to run Social Media Agent autonomously with a perceive-plan-act-verify-report loop. Topics, drafts, scheduling, and review — human approves before posting
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # Social Media Agent
 
 > Topics, drafts, scheduling, and review — human approves before posting

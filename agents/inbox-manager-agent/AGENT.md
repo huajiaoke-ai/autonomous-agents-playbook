@@ -1,3 +1,9 @@
+---
+name: inbox-manager-agent
+description: 当用户需要全自动运行邮件管理 Agent · Inbox Manager Agent时使用，自主循环感知、规划、执行、验证并汇报。自动分类、摘要、起草回复，重要邮件不漏
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 邮件管理 Agent · Inbox Manager Agent
 
 > 自动分类、摘要、起草回复，重要邮件不漏

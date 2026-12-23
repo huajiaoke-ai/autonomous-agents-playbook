@@ -1,3 +1,9 @@
+---
+name: social-media-agent
+description: 当用户需要全自动运行社媒运营 Agent · Social Media Agent时使用，自主循环感知、规划、执行、验证并汇报。选题、写稿、排期、复盘，一条龙但发布前过目
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 社媒运营 Agent · Social Media Agent
 
 > 选题、写稿、排期、复盘，一条龙但发布前过目

@@ -1,3 +1,9 @@
+---
+name: deep-research-agent
+description: 当用户需要全自动运行深度研究 Agent · Deep Research Agent时使用，自主循环感知、规划、执行、验证并汇报。给定一个问题，自动拆解、检索、交叉验证，产出带来源的报告
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 深度研究 Agent · Deep Research Agent
 
 > 给定一个问题，自动拆解、检索、交叉验证，产出带来源的报告

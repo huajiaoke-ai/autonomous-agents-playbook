@@ -1,3 +1,9 @@
+---
+name: content-creator-agent
+description: 当用户需要全自动运行内容创作 Agent · Content Creator Agent时使用，自主循环感知、规划、执行、验证并汇报。从选题到成稿：大纲、初稿、配图说明、发布清单
+tools: Read, Write, Edit, Bash, WebSearch, WebFetch
+---
+
 # 内容创作 Agent · Content Creator Agent
 
 > 从选题到成稿：大纲、初稿、配图说明、发布清单
